@@ -1,0 +1,18 @@
+.select-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.select-label {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.select-field {
+    height: 45px;
+
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+
+    padding-left: 10px;
+}
